@@ -1,0 +1,171 @@
+/* simple css  */
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    width: 100%;
+    height: 100vh;
+    overflow-x: hidden;
+}
+
+h1{
+    font-size: 50px;
+    font-family: sans-serif;
+    margin-top: 50px;
+    margin-left: 350px;
+}
+p{
+    font-size: 20px;
+    font-family: sans-serif;
+    margin-top: 10px;
+    margin-left: 400px;
+}
+
+/* parant of counter section controller  */
+
+.counter__section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 200px;
+}
+
+/* Counter boxs  */
+
+.counter__box1{
+    width: 150px;
+    height: 150px;
+    border: 2px solid #333333;
+    background: linear-gradient(#313131,#212121);
+    border-radius: 10px;
+}
+.counter__box2{
+    width: 150px;
+    height: 150px;
+    border: 2px solid #333333;
+    background: linear-gradient(#313131,#212121);
+    border-radius: 10px;
+}
+.counter__box3{
+    width: 150px;
+    height: 150px;
+    border: 2px solid #333333;
+    background: linear-gradient(#313131,#212121);
+    border-radius: 10px;
+}
+.counter__box4{
+    width: 150px;
+    height: 150px;
+    border: 2px solid #333333;
+    background: linear-gradient(#313131,#212121);
+    border-radius: 10px;
+}
+.counter__box5{
+    width: 150px;
+    height: 150px;
+    border: 2px solid #333333;
+    background: linear-gradient(#313131,#212121);
+    border-radius: 10px;
+}
+.counter__box6{
+    width: 150px;
+    height: 150px;
+    border: 2px solid #333333;
+    background: linear-gradient(#313131,#212121);
+    border-radius: 10px;
+}
+
+/* counter section number like 12 30 24 etc  */
+
+.box1__countT{
+    color: #fff;
+    font-family: sans-serif;
+    z-index: 10;
+    margin-left: 48px;
+    margin-top: 25px;
+}
+.box2__countT{
+    color: #fff;
+    font-family: sans-serif;
+    z-index: 10;
+    margin-left: 48px;
+    margin-top: 25px;
+}
+.box3__countT{
+    color: #fff;
+    font-family: sans-serif;
+    z-index: 10;
+    margin-left: 48px;
+    margin-top: 25px;
+}
+.box4__countT{
+    color: #fff;
+    font-family: sans-serif;
+    z-index: 10;
+    margin-left: 48px;
+    margin-top: 25px;
+}
+.box5__countT{
+    color: #fff;
+    font-family: sans-serif;
+    z-index: 10;
+    margin-left: 48px;
+    margin-top: 25px;
+}
+.box6__countT{
+    color: #fff;
+    font-family: sans-serif;
+    z-index: 10;
+    margin-left: 48px;
+    margin-top: 25px;
+}
+
+/* counter boxs name like client projects etc  */
+
+.box1__name{
+    color: #fff;
+    font-size: 20px;
+    margin-left: 33px;
+    margin-top: 10px;
+    font-family: sans-serif;
+}
+.box2__name{
+    color: #fff;
+    font-size: 20px;
+    margin-left: 45px;
+    margin-top: 10px;
+    font-family: sans-serif;
+}
+.box3__name{
+    color: #fff;
+    font-size: 20px;
+    margin-left: 40px;
+    margin-top: 10px;
+    font-family: sans-serif;
+}
+.box4__name{
+    color: #fff;
+    font-size: 20px;
+    margin-left: 48px;
+    margin-top: 10px;
+    font-family: sans-serif;
+}
+.box5__name{
+    color: #fff;
+    font-size: 20px;
+    margin-left: 48px;
+    margin-top: 10px;
+    font-family: sans-serif;
+}
+.box6__name{
+    color: #fff;
+    font-size: 20px;
+    margin-left: 37px;
+    margin-top: 10px;
+    font-family: sans-serif;
+}

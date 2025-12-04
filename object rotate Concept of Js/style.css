@@ -1,0 +1,26 @@
+html,body{
+    background-color: #000000;
+}
+
+.decreasingTime_container{
+    width: 200px;
+    height: 200px;
+    border: 2px solid #fff;
+    color:#fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 450px;
+    margin-top: 200px;
+    font-size: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 150px #ffffff41;
+}
+
+.settime_h1{
+    text-shadow: 0 0 50px #fff,
+    0 0 1px #fff,
+    0 0 1px #fff,
+    0 0 1px #fff,
+    0 0 1px #fff;
+}

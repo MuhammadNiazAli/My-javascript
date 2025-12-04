@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        header{
+            width: 30%;
+            height: 100vh;
+            background-color: #121212;
+            z-index: 100;
+            position: absolute;
+        }
+        nav ul{
+            display: inline;
+            align-items: center;
+            justify-content: center;
+            margin-left: 110px;
+            position: absolute;
+            margin-top: -200px;
+        }
+        li{
+            margin: 20px;
+        }
+
+        .top-btn{
+            margin-top: 150px;
+            margin-left: 60px;
+            position: absolute;
+            background-color: rgba(255, 255, 255, 0.541);
+            width: 200px;
+        }
+        .logo{
+            position: absolute;
+            margin-top: -500px;
+            margin-left: 120px;
+            cursor: pointer;
+        }
+        #main{
+            position: relative;
+            margin-top: 100px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+       <h1 onclick="loaddata4()" class="logo"><span class="logo-span">AJ</span>AX</h1>
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Service</li>
+                <li>Gallery</li>
+                <li>Contact</li>
+            </ul>
+        </nav>
+        <button onclick="loaddata3()" class="top-btn">Get Start</button>
+    </header>
+</body>
+</html>

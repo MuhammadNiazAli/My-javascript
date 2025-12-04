@@ -1,0 +1,43 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+}
+
+.container{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.elem{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    height: 150px;
+    overflow: hidden;
+}
+
+h1{
+    font-size: 50px;
+    margin-left: 20px;
+    mix-blend-mode: difference;
+}
+
+img{
+    opacity: 0;
+    z-index: 1;
+    transition: all linear 0.3s;
+    object-fit: cover;
+    object-position: center;
+    position: absolute;
+    transform: translate(-50%,-50%);
+}
